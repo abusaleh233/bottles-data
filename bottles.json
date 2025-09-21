@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "brand": "AquaPure",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "color": "Matte Black",
+    "price": 25.99,
+    "weight": "320g",
+    "image": "https://example.com/images/aquapure-750.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "HydroFlow",
+    "capacity": "1000ml",
+    "material": "Tritan Plastic",
+    "color": "Clear Blue",
+    "price": 15.5,
+    "weight": "210g",
+    "image": "https://example.com/images/hydroflow-1000.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "PeakSip",
+    "capacity": "500ml",
+    "material": "Titanium Steel",
+    "color": "Gunmetal Grey",
+    "price": 42.0,
+    "weight": "260g",
+    "image": "https://example.com/images/peaksip-500.jpg"
+  },
+  {
+    "id": 4,
+    "brand": "EcoSip",
+    "capacity": "600ml",
+    "material": "Silicone",
+    "color": "Ocean Blue",
+    "price": 18.75,
+    "weight": "95g",
+    "image": "https://example.com/images/ecosip-600.jpg"
+  },
+  {
+    "id": 5,
+    "brand": "PureStream",
+    "capacity": "800ml",
+    "material": "Steel + Filter",
+    "color": "Polar White",
+    "price": 34.99,
+    "weight": "380g",
+    "image": "https://example.com/images/purestream-800.jpg"
+  }
+]
